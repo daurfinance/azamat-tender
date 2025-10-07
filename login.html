@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход - Azamat Tender</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/auth.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="assets/azamat_tender_logo.png" alt="Azamat Tender Logo">
+                        <span class="logo-text">Azamat Tender</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="auth-section">
+        <div class="container">
+            <div class="auth-container">
+                <div class="auth-box">
+                    <h2 class="auth-title">Вход в систему</h2>
+                    <form id="login-form" class="auth-form">
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="password">Пароль</label>
+                            <input type="password" id="password" name="password" required>
+                        </div>
+                        <div class="form-group form-checkbox">
+                            <input type="checkbox" id="remember" name="remember">
+                            <label for="remember">Запомнить меня</label>
+                        </div>
+                        <div class="form-group">
+                            <button type="submit" class="btn btn-primary btn-block">Войти</button>
+                        </div>
+                        <div class="auth-links">
+                            <a href="#" class="forgot-password">Забыли пароль?</a>
+                            <a href="register.html" class="register-link">Регистрация</a>
+                        </div>
+                    </form>
+                    <div class="auth-separator">
+                        <span>или</span>
+                    </div>
+                    <div class="demo-login">
+                        <h3>Демо-доступ</h3>
+                        <div class="demo-buttons">
+                            <button class="btn btn-demo" data-role="customer">Войти как заказчик</button>
+                            <button class="btn btn-demo" data-role="supplier">Войти как поставщик</button>
+                            <button class="btn btn-demo" data-role="bank">Войти как банк</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2025 Azamat Tender. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "name": "azamat-tender",
+  "version": "1.0.0",
+  "description": "Azamat Tender - Платформа для государственных закупок",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve",
+    "build": "echo 'No build step required'"
+  },
+  "keywords": [
+    "tender",
+    "procurement",
+    "government"
+  ],
+  "author": "Azamat Tender",
+  "license": "MIT",
+  "dependencies": {
+    "serve": "^14.0.0"
+  }
+}

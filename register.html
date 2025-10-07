@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация - Azamat Tender</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/auth.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="assets/azamat_tender_logo.png" alt="Azamat Tender Logo">
+                        <span class="logo-text">Azamat Tender</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="auth-section">
+        <div class="container">
+            <div class="auth-container">
+                <div class="auth-box">
+                    <h2 class="auth-title">Регистрация</h2>
+                    <form id="register-form" class="auth-form">
+                        <input type="hidden" id="role" name="role" value="customer">
+                        
+                        <div class="role-selector">
+                            <div class="role-option active" data-role="customer">
+                                <h4>Заказчик</h4>
+                                <p>Размещение закупок</p>
+                            </div>
+                            <div class="role-option" data-role="supplier">
+                                <h4>Поставщик</h4>
+                                <p>Участие в закупках</p>
+                            </div>
+                            <div class="role-option" data-role="bank">
+                                <h4>Банк</h4>
+                                <p>Выдача БГ</p>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">ФИО</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                        </div>
+                        
+                        <div id="company-fields">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="company-name">Название организации</label>
+                                    <input type="text" id="company-name" name="company-name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="bin">БИН</label>
+                                    <input type="text" id="bin" name="bin" required>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div id="bank-fields" style="display: none;">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="bank-name">Название банка</label>
+                                    <input type="text" id="bank-name" name="bank-name">
+                                </div>
+                                <div class="form-group">
+                                    <label for="bank-license">Номер лицензии</label>
+                                    <input type="text" id="bank-license" name="bank-license">
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="password">Пароль</label>
+                                <input type="password" id="password" name="password" required>
+                                <p class="form-note">Минимум 8 символов, включая буквы и цифры</p>
+                            </div>
+                            <div class="form-group">
+                                <label for="confirm-password">Подтверждение пароля</label>
+                                <input type="password" id="confirm-password" name="confirm-password" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group form-checkbox">
+                            <input type="checkbox" id="terms" name="terms" required>
+                            <label for="terms">Я согласен с <a href="#">условиями использования</a> и <a href="#">политикой конфиденциальности</a></label>
+                        </div>
+                        
+                        <div class="form-error"></div>
+                        <div class="form-success"></div>
+                        
+                        <div class="form-group">
+                            <button type="submit" class="btn btn-primary btn-block">Зарегистрироваться</button>
+                        </div>
+                        
+                        <div class="auth-links">
+                            <span>Уже есть аккаунт?</span>
+                            <a href="login.html">Войти</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2025 Azamat Tender. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>

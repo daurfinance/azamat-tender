@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет поставщика - Azamat Tender</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/dashboard.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="assets/azamat_tender_logo.png" alt="Azamat Tender Logo">
+                        <span class="logo-text">Azamat Tender</span>
+                    </a>
+                </div>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="supplier-dashboard.html" class="active">Панель управления</a></li>
+                        <li><a href="#">Закупки</a></li>
+                        <li><a href="#">Мои заявки</a></li>
+                        <li><a href="#">Контракты</a></li>
+                        <li><a href="#">Банковские гарантии</a></li>
+                    </ul>
+                </nav>
+                <div class="user-menu">
+                    <div class="user-info">
+                        <span class="user-name">Демо Поставщик</span>
+                        <span class="user-role">Поставщик</span>
+                    </div>
+                    <div class="user-avatar">
+                        <img src="assets/avatar-placeholder.png" alt="User Avatar">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h3>Навигация</h3>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="#" class="active"><i class="icon-dashboard"></i> Обзор</a></li>
+                    <li><a href="#"><i class="icon-tenders"></i> Закупки</a></li>
+                    <li><a href="#"><i class="icon-bids"></i> Мои заявки</a></li>
+                    <li><a href="#"><i class="icon-contracts"></i> Контракты</a></li>
+                    <li><a href="#"><i class="icon-bank"></i> Банковские гарантии</a></li>
+                    <li><a href="#"><i class="icon-settings"></i> Настройки</a></li>
+                    <li><a href="#" class="logout"><i class="icon-logout"></i> Выйти</a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="demo-badge">
+                    <span>Демо-режим</span>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <div class="dashboard-header">
+                <h1>Панель управления поставщика</h1>
+                <div class="demo-notice">
+                    <p>Вы находитесь в демо-режиме. Все действия симулируются и не влияют на реальные данные.</p>
+                </div>
+            </div>
+
+            <div class="stats-cards">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="icon-tenders"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>Доступные закупки</h3>
+                        <p class="stat-value">24</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="icon-bids"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>Мои заявки</h3>
+                        <p class="stat-value">8</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="icon-contracts"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>Активные контракты</h3>
+                        <p class="stat-value">3</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="icon-bank"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>Банковские гарантии</h3>
+                        <p class="stat-value">5</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dashboard-section">
+                <div class="section-header">
+                    <h2>Доступные закупки</h2>
+                    <a href="#" class="btn btn-secondary">Все закупки</a>
+                </div>
+                <div class="data-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Название</th>
+                                <th>Заказчик</th>
+                                <th>Бюджет</th>
+                                <th>Срок подачи</th>
+                                <th>Статус</th>
+                                <th>Действия</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>TN-2025-001</td>
+                                <td>Поставка компьютерного оборудования</td>
+                                <td>АО "ДемоКомпания"</td>
+                                <td>5 000 000 ₸</td>
+                                <td>15.10.2025</td>
+                                <td><span class="status-badge status-active">Активна</span></td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <button class="btn-icon" title="Просмотреть"><i class="icon-view"></i></button>
+                                        <button class="btn-icon" title="Подать заявку"><i class="icon-bid"></i></button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>TN-2025-002</td>
+                                <td>Услуги по разработке программного обеспечения</td>
+                                <td>ТОО "ИТ-Решения"</td>
+                                <td>3 500 000 ₸</td>
+                                <td>20.10.2025</td>
+                                <td><span class="status-badge status-active">Активна</span></td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <button class="btn-icon" title="Просмотреть"><i class="icon-view"></i></button>
+                                        <button class="btn-icon" title="Подать заявку"><i class="icon-bid"></i></button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>TN-2025-003</td>
+                                <td>Поставка офисной мебели</td>
+                                <td>ГУ "Департамент образования"</td>
+                                <td>2 000 000 ₸</td>
+                                <td>25.10.2025</td>
+                                <td><span class="status-badge status-active">Активна</span></td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <button class="btn-icon" title="Просмотреть"><i class="icon-view"></i></button>
+                                        <button class="btn-icon" title="Подать заявку"><i class="icon-bid"></i></button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>TN-2025-004</td>
+                                <td>Услуги по обслуживанию оргтехники</td>
+                                <td>АО "ТрансКомпани"</td>
+                                <td>1 500 000 ₸</td>
+                                <td>30.10.2025</td>
+                                <td><span class="status-badge status-active">Активна</span></td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <button class="btn-icon" title="Просмотреть"><i class="icon-view"></i></button>
+                                        <button class="btn-icon" title="Подать заявку"><i class="icon-bid"></i></button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>TN-2025-005</td>
+                                <td>Поставка канцелярских товаров</td>
+                                <td>ТОО "Офис Плюс"</td>
+                                <td>500 000 ₸</td>
+                                <td>05.11.2025</td>
+                                <td><span class="status-badge status-active">Активна</span></td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <button class="btn-icon" title="Просмотреть"><i class="icon-view"></i></button>
+                                        <button class="btn-icon" title="Подать заявку"><i class="icon-bid"></i></button>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="dashboard-section">
+                <div class="section-header">
+                    <h2>Мои заявки</h2>
+                    <a href="#" class="btn btn-primary">Создать заявку</a>
+                </div>
+                <div class="data-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID заявки</th>
+                                <th>Закупка</th>
+                                <th>Сумма</th>
+                                <th>Дата подачи</th>
+                                <th>Статус</th>
+                                <th>БГ</th>
+                                <th>Действия</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>BID-2025-001</td>
+                                <td>TN-2025-001</td>
+                                <td>4 850 000 ₸</td>
+                                <td>05.10.2025</td>
+                                <td><span class="status-badge status-pending">На рассмотрении</span></td>
+                                <td><span class="status-badge status-verified">Проверена</span></td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <button class="btn-icon" title="Просмотреть"><i class="icon-view"></i></button>
+                                        <button class="btn-icon" title="Редактировать"><i class="icon-edit"></i></button>
+                                        <button class="btn-icon" title="Отозвать"><i class="icon-cancel"></i></button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>BID-2025-002</td>
+                                <td>TN-2025-002</td>
+                                <td>3 400 000 ₸</td>
+                                <td>07.10.2025</td>
+                                <td><span class="status-badge status-pending">На рассмотрении</span></td>
+                                <td><span class="status-badge status-verified">Проверена</span></td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <button class="btn-icon" title="Просмотреть"><i class="icon-view"></i></button>
+                                        <button class="btn-icon" title="Редактировать"><i class="icon-edit"></i></button>
+                                        <button class="btn-icon" title="Отозвать"><i class="icon-cancel"></i></button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>BID-2025-003</td>
+                                <td>TN-2025-003</td>
+                                <td>1 950 000 ₸</td>
+                                <td>10.10.2025</td>
+                                <td><span class="status-badge status-pending">На рассмотрении</span></td>
+                                <td><span class="status-badge status-verified">Проверена</span></td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <button class="btn-icon" title="Просмотреть"><i class="icon-view"></i></button>
+                                        <button class="btn-icon" title="Редактировать"><i class="icon-edit"></i></button>
+                                        <button class="btn-icon" title="Отозвать"><i class="icon-cancel"></i></button>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="dashboard-section">
+                <div class="section-header">
+                    <h2>Банковские гарантии</h2>
+                    <a href="#" class="btn btn-primary">Запросить БГ</a>
+                </div>
+                <div class="data-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID гарантии</th>
+                                <th>Закупка</th>
+                                <th>Банк</th>
+                                <th>Сумма</th>
+                                <th>Срок действия</th>
+                                <th>Статус</th>
+                                <th>Действия</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>BG-2025-001</td>
+                                <td>TN-2025-001</td>
+                                <td>АО "Демо Банк"</td>
+                                <td>485 000 ₸</td>
+                                <td>15.12.2025</td>
+                                <td><span class="status-badge status-verified">Активна</span></td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <button class="btn-icon" title="Просмотреть"><i class="icon-view"></i></button>
+                                        <button class="btn-icon" title="Скачать"><i class="icon-download"></i></button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>BG-2025-002</td>
+                                <td>TN-2025-002</td>
+                                <td>АО "Демо Банк"</td>
+                                <td>340 000 ₸</td>
+                                <td>20.12.2025</td>
+                                <td><span class="status-badge status-verified">Активна</span></td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <button class="btn-icon" title="Просмотреть"><i class="icon-view"></i></button>
+                                        <button class="btn-icon" title="Скачать"><i class="icon-download"></i></button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>BG-2025-003</td>
+                                <td>TN-2025-003</td>
+                                <td>АО "Демо Банк"</td>
+                                <td>195 000 ₸</td>
+                                <td>25.12.2025</td>
+                                <td><span class="status-badge status-verified">Активна</span></td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <button class="btn-icon" title="Просмотреть"><i class="icon-view"></i></button>
+                                        <button class="btn-icon" title="Скачать"><i class="icon-download"></i></button>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
